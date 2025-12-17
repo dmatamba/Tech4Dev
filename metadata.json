@@ -1,0 +1,5 @@
+{
+  "name": "MobiSocial",
+  "description": "Système de gestion intelligente des mobilisateurs sociaux avec hiérarchie sanitaire (Province, Zone, Aire, Village) et intégration IA pour l'analyse de couverture.",
+  "requestFramePermissions": []
+}
